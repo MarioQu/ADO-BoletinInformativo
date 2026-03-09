@@ -1,0 +1,72 @@
+:root{
+    --white:    #ffffff;
+    --black:    #000000;
+    --purple1:  #39143E;
+    --purple2:  #5F2167;
+    --dark1:    #1D1F24;
+    --dark2:    #2D2E30;
+}
+
+.border{
+    border: 1px dashed #00ffff !important;
+}
+body{
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+.titles1{
+    font-weight: 600;
+    font-size: 24px;
+}
+.titles2{
+    font-weight: 700;
+    font-size: 18px;
+}
+.links1{
+    color: var(--purple2);
+    text-decoration: none !important;
+    font-weight: 600;
+}.links1:hover{
+    color: #E11F2A;
+}
+.fwhite{
+    color: var(--white);
+}
+.fpurple2{
+    color: var(--purple2);
+}
+.fdark1{
+    color: var(--dark1);
+}
+
+.hero{
+    background-image: url("../images/head.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+}
+.hero .logo{
+    width: 100px;
+}
+hr{
+    border-top: 1px solid var(--dark2);
+    width: 100px;
+}
+
+footer{
+    background-color: #5F2167;
+}
+footer p{
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 400;
+}
+.footer2{
+    background-color: #260D29;
+    color: #fff;
+}.footer2{
+    background-color: #260D29;
+}
